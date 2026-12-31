@@ -1,0 +1,7 @@
+WAAM/
+reports/
+*.vtk
+M1_*.csv
+M2_*.csv
+.ipynb_checkpoints/
+__pycache__/
